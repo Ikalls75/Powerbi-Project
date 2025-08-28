@@ -18,6 +18,7 @@ Visualisasi data publikasi OJK mengenai total aset industri asuransi konvensiona
 
 📬 Kontak
 
-Diskusi lebih lanjut bisa dilakukan melalui LinkedIn
+Diskusi lebih lanjut bisa dilakukan melalui [LinkedIn](www.linkedin.com/in/haikal-al-faruqi)
+
 
 ⚡ Turning data into insight through visualization.
